@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — CorpTranslate</title>
+  <link rel="icon" type="image/png" href="./icon-128.png" />
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1668e8;
+      --border: rgba(15, 23, 42, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1017;
+        --surface: #151b26;
+        --ink: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #4c95ff;
+        --border: rgba(241, 245, 249, 0.12);
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 22px 48px;
+      line-height: 1.68;
+      color: var(--ink);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1 { font-size: 2rem; letter-spacing: -0.02em; margin-bottom: 6px; }
+    h2 { font-size: 1.2rem; margin-top: 28px; }
+    .meta { color: var(--muted); font-size: 0.94rem; margin-bottom: 24px; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>Effective date:</strong> November 29, 2026 · CorpTranslate</p>
+
+  <p>CorpTranslate is designed to keep your screen content private. Screen captures and text recognition run locally on your Mac, and we do not collect personal profiles, analytics, or advertising identifiers.</p>
+
+  <h2>1. Screen Capture &amp; On-Device OCR</h2>
+  <ul>
+    <li>CorpTranslate captures only the rectangular screen area you explicitly select after triggering capture. It never records your screen or audio in the background.</li>
+    <li>Captured pixels are processed strictly in memory on your Mac using Apple ScreenCaptureKit and Apple Vision OCR, then discarded immediately.</li>
+    <li>Screenshots are never saved to disk and are never uploaded to our servers or any translation provider.</li>
+  </ul>
+
+  <h2>2. Translation Processing</h2>
+  <ul>
+    <li><strong>Apple Offline (Free Engine):</strong> When Apple offline language packs are installed on macOS 15+, translation runs entirely on-device with zero network requests.</li>
+    <li><strong>Cloud Free Fallback:</strong> When offline packs are unavailable, only the recognized plain text (never images) is sent transiently for translation.</li>
+    <li><strong>Custom AI (Your API Key):</strong> When configured, recognized text is sent directly from your Mac to the OpenAI-compatible endpoint you specify. Your API key is stored encrypted in your macOS Keychain and never touches our infrastructure.</li>
+    <li><strong>CorpTranslate Pro Cloud:</strong> Only the recognized text and your App Store signed subscription proof (StoreKit 2 transaction JWS) are sent over TLS to our relay service (<code>corptranslate-api.fallback.page</code>) to authenticate entitlement, enforce per-subscription rate/character quotas, and stream the translation. Translation inputs and outputs are processed in memory only and are not stored or logged.</li>
+  </ul>
+
+  <h2>3. Data We Do Not Collect</h2>
+  <ul>
+    <li>No user accounts, email registration, third-party analytics SDKs, crash telemetry trackers, or advertising trackers.</li>
+    <li>Preferences (such as hotkey, target language, and card opacity) are stored locally in macOS <code>UserDefaults</code>.</li>
+  </ul>
+
+  <h2>4. Purchases &amp; Subscriptions</h2>
+  <p>CorpTranslate Pro subscriptions in the Mac App Store are processed securely by Apple via StoreKit 2. We never see or store your payment card or Apple ID billing details.</p>
+
+  <h2>5. Contact</h2>
+  <p>Questions about privacy? Email <a href="mailto:kayla.oneal.dev@gmail.com">kayla.oneal.dev@gmail.com</a> or visit <a href="./support.html">Support</a>.</p>
+
+  <hr style="border:none;border-top:1px solid var(--border);margin:36px 0;" />
+
+  <h2>隐私政策摘要（简体中文）</h2>
+  <p>CorpTranslate 仅在您主动触发并框选屏幕区域时截取选区图像，并在 Mac 本地通过 Apple Vision 完成文字与表格识别。截图仅在内存中处理，不会保存至硬盘，也不会向任何服务器上传截图图片。仅识别后的文本内容会按您选择的引擎（Apple 本地离线、免费云端、您自配的 API Key 或 Pro 云端中转）进行实时翻译；云端中转仅做传输与配额校验，不留存或记录您的原文与译文。Pro 订阅通过 Apple App Store 安全处理，不收集任何个人身份或追踪数据。</p>
+
+  <p><a href="./index.html">Back to CorpTranslate</a> · <a href="./support.html">Support</a></p>
+  <footer>© 2026 Hunan Bage Intelligent Technology Co., Ltd.</footer>
+</body>
+</html>

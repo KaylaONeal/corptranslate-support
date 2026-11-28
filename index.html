@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CorpTranslate — Screen OCR &amp; Layout-Preserving Translator for Mac</title>
+  <link rel="icon" type="image/png" href="./icon-128.png" />
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1668e8;
+      --accent-soft: rgba(22, 104, 232, 0.09);
+      --border: rgba(15, 23, 42, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1017;
+        --surface: #151b26;
+        --ink: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #4c95ff;
+        --accent-soft: rgba(76, 149, 255, 0.14);
+        --border: rgba(241, 245, 249, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 42px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 1.05rem; }
+    .brand img { width: 34px; height: 34px; border-radius: 8px; }
+    nav { display: flex; gap: 20px; font-size: 0.94rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.025em; }
+    .lead { font-size: 1.05rem; color: var(--muted); margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h2 { font-size: 1rem; margin: 0 0 8px; }
+    .card p { font-size: 0.92rem; color: var(--muted); margin: 0; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="./icon-128.png" alt="CorpTranslate" />
+        <span>CorpTranslate</span>
+      </div>
+      <nav>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">macOS Menu Bar Utility · macOS 14+</span>
+      <h1>Select any screen region. Translate with tables &amp; layout intact.</h1>
+      <p class="lead">
+        CorpTranslate captures only the rectangle you select, recognizes text and tables locally on your Mac with Apple Vision,
+        and presents clean translations in a non-activating floating frosted card—with one-click TSV (Excel), Markdown, and plain-text copy.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>On-Device Vision OCR</h2>
+        <p>Extracts paragraphs, headings, lists, and multi-column tables locally via Apple Vision—screenshots never leave your Mac.</p>
+      </div>
+      <div class="card">
+        <h2>Flexible Engines</h2>
+        <p>Start immediately with built-in Free translation (Apple Offline + cloud fallback), connect your own OpenAI-compatible Key, or subscribe to Pro Cloud.</p>
+      </div>
+      <div class="card">
+        <h2>Built for Real Workflows</h2>
+        <p>Pin cards above apps, tune translucency, speak translations aloud, or copy structured tables directly into Excel and Notion.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Hunan Bage Intelligent Technology Co., Ltd.</span>
+      <span><a href="./support.html">Support</a> · <a href="./privacy.html">Privacy Policy</a> · <a href="mailto:kayla.oneal.dev@gmail.com">kayla.oneal.dev@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
